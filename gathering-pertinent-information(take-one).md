@@ -14,3 +14,4 @@ an intermittent-operation or continuous-operation hoisting andconveying machine 
 |2| Sensors, robotic arm | There is a use of hydraulics, here the sensors identify the boxes(loads) and transfer them to the conveyer belt, here there is a use of automation programming sensing | https://www.youtube.com/watch?v=1pVwxnpDiO4 |
 ***
 ## PHOTOS RELATED TO THE ABOVE EXISTING SOLUTIONS
+![1](Screenshot(5)) ![2](Screenshot(6)) ![3](Screenshot(7)) ![4](Screenshot(8))
