@@ -1,33 +1,45 @@
 # LOADING UNLOADING MACHINE
 ## NEED STATEMENT:
-ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICALIS PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
+ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICLES PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
 ## ACTUAL PROBLEM :
-ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICALIS PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
-## ABOUT LOADDING UNLOADING MACHINE:
-an intermittent-operation or continuous-operation hoisting andconveying machine used to perform loading-unloading, conveying, and stackingoperations with bulk and unit (piece) goods. The machines frequently includeindependent hoists or conveying machines or units.Loading-unloading machines may be stationary, mobile, or self-propelled (withwheels or crawlers), depending on the operations performed. They may be driven byinternal-combustion engines or electric motors; whose power is transmitted to theworking and drive elements through mechanical or hydraulic transmissions. Loading-unloading machines are divided into two basic groups: loaders, which primarilyperform loading operations but are often also used for conveying goods, andunloaders, which are generally used only for unloading bulk goods. The term “loading unloading machine” is also used in a broader sense to apply to all machinesthat can be used in loading-unloading work, such as cranes, portable and mobileconveyors, power shovels, and scrapers.
+ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICLES PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
+## ABOUT LOADING UNLOADING MACHINE:
+an intermittent-operation or continuous-operation hoisting and conveying machine used to perform loading-unloading, conveying, and stacking operations with bulk and unit (piece) goods. The machines frequently include independent hoists or conveying machines or units.Loading-unloading machines may be stationary, mobile, or self-propelled (with wheels or crawlers), depending on the operations performed. They may be driven by-internal-combustion engines or electric motors; whose power is transmitted to the working and drive elements through mechanical or hydraulic transmissions. Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, understand, which are generally used only for unloading bulk goods. The term “loading unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.
 
 ## THE EXISTING SOLUTIONS FOR LOADING UNLOADING 
-* robotic arms
-* forklifts
-* conveyor belts
-* electromagnetic cranes
-* traditional cranes
-* suction lifts 
-* hydraulic lifts 
-* human labor 
-***
-| SL NO | MECHANICAL/ELECTRICAL COMPONENTS | WORKING PRINCIPLE | LINKS |
-|----|----|----|----|
-| 1 | Chains, motors, semi-automated control system, gears, manual system control | The conveyer puts the loads on a desired location, while the chains with the automated system carries the loads to the preferred location for loading or unloading | https://www.youtube.com/watch?v=pbpvyZqZgL0 |
-|2| Motors, battery, conveyer belts, automated sensors | Here the sacks are sensed and loaded to the vehicle using the conveyer belts and the automated sensing machine which senses the sacks |https://www.youtube.com/watch?v=U7_lxH-qB5I |
-|2| Sensors, robotic arm | There is a use of hydraulics, here the sensors identify the boxes(loads) and transfer them to the conveyer belt, here there is a use of automation programming sensing | https://www.youtube.com/watch?v=1pVwxnpDiO4 |
+* Robotic arms
+* Forklifts
+* Conveyor belts
+* Electromagnetic cranes
+* Traditional cranes
+* Suction lifts 
+* Hydraulic lifts 
+* Human labor 
 
 ## EXPLORE-ABLE AREAS THAT WILL MAKE LOADING UNLOADING EFFICIENT 
-* power assumption
-* build material
-* mobility 
-* capacity
-* time consumption
-* versatile  design
-* human labor
-* cost efficiency
+* Power assumption
+* Build material
+* Mobility 
+* Capacity
+* Time consumption
+* Versatile  design
+* Human labor
+* Cost efficiency
+***
+
+| SL NO | MECHANICAL/ELECTRICAL COMPONENTS | WORKING PRINCIPLE | LINKS |
+|----|----|----|----|
+| 1 | Chains, motors, semi-automated control system, gears, manual system control | The conveyor puts the loads on a desired location, while the chains with the automated system carries the loads to the preferred location for loading or unloading | https://www.youtube.com/watch?v=pbpvyZqZgL0 |
+|2| Motors, battery, conveyor belts, automated sensors | Here the sacks are sensed and loaded to the vehicle using the conveyor belts and the automated sensing machine which senses the sacks |https://www.youtube.com/watch?v=U7_lxH-qB5I |
+|3| Sensors, robotic arm | There is a use of hydraulics, here the sensors identify the boxes(loads) and transfer them to the conveyor belt, here there is a use of automation programming sensing | https://www.youtube.com/watch?v=1pVwxnpDiO4 |
+
+### 1.CONVEYOR BELTS
+A conveyor system is a common piece of mechanical handling equipment that moves materials from one location to another. Conveyors are especially useful in applications involving the transportation of heavy or bulky materials. Conveyor systems allow quick and efficient transportation for a wide variety of materials, which make them very popular in the material handling and packaging industries. They also have popular consumer applications, as they are often found in supermarkets and airports, constituting the final leg of item/ bag delivery to customers. Many kinds of conveying systems are available and are used according to the various needs of different industries. There are chain conveyors (floor and overhead) as well. Chain conveyors consist of enclosed tracks, I-Beam, towline, power & free, and hand pushed trolleys.
+### 2.ELECTROMAGNETIC LIFTS
+Huge, strong electromagnets are employed in heavy industrial cranes, such as those in salvage yards, to lift, move and drop heavy iron or steel objects. These electromagnets are typically contained in a heavy cage or machined steel casing, insulated from the copper or aluminum winding inside.
+### 3.ROBOTIC ARMS
+An industrial robot is a robot system used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axis.[1]
+Typical applications of robots include welding, painting, assembly, pick and place for printed circuit boards, packaging and labeling, palletizing, product inspection, and testing; all accomplished with high endurance, speed, and precision. They can assist in material handling.
+In the year 2015, an estimated 1.64 million industrial robots were in operation worldwide according to International Federation of Robotics (IFR).[2]
+***
+
