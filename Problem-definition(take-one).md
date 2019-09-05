@@ -36,4 +36,10 @@
 |Power efficient|1|1|***|1|3|
 |Motile|0|0|0|***|0|
 
+## VERSION 1.1
+Design a loading and unloading machine that will load and unload the required goods. The machine should be sturdy and strong. It should be quick enough in loading and unloading. The machine should be power efficient. It should be movable.
 
+## IDENTIFYING CONSTRAINTS
+* The machine should have dimensions of 10ft length, 4ft width, and 5ft height.
+* The machine should be capable of lifting 2 bags of 25kg each at once.
+*  
