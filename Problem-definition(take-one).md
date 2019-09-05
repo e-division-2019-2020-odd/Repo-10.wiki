@@ -22,7 +22,7 @@
 |15. | | | |
 
 ## FRAMING OBJECTIVES
-* Design a loading-unloading machine that will load and unload goods required materials.
+* Design a loading-unloading machine that will load and unload required materials/goods.
 * The machine should be sturdy and strong.
 * It should be quick enough in loading and unloading.
 * It should be power efficient.
