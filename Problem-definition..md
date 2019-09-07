@@ -10,7 +10,7 @@
 |3.|what kind of goods do you want to load and unload using the machine? |Sacks/bags of cement and bricks. |Objective. |
 |4.|What should be the size of the machine?  |1 ft in length, 20 cm in width and 20 cm in height. |Constraint. |
 |5.|Of what capacity do you want the machine to be? |I want the machine to carry at least 2 bags at a time. |Constraint. |
-|6.|Should the machine be capcitised with backup power system?| Yes,it would be better if u do so| . |Function. |
+|6.|Should the machine be capcitised with backup power system?| Yes,it would be better if u do so|Function |
 |7.|Do you want the machine to be fully automatic or semi automatic? |It should be fully automatic. |Function. |
 |8.|How should the machine load the bags? |The bags should be kept automatically on the conveyor belt with a robotic arm. |Objective. |
 |9. |Should unloading also be done automatically? |Yes, It would help a lot. |Function.|
