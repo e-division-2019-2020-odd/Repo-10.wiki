@@ -41,6 +41,7 @@ Huge, strong electromagnets are employed in heavy industrial cranes, such as tho
 ### 3.ROBOTIC ARMS
 An industrial robot is a robot system used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axis.[1]
 Typical applications of robots include welding, painting, assembly, pick and place for printed circuit boards, packaging and labeling, palletizing, product inspection, and testing; all accomplished with high endurance, speed, and precision. They can assist in material handling.
-In the year 2015, an estimated 1.64 million industrial robots were in operation worldwide according to International Federation of Robotics (IFR).[2]
+In the year 2015, an estimated 1.64 million industrial robots were in operation worldwide according to International Federation of Robotics.
+![robotic arm](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(11).png?raw=true)
 ***
 
