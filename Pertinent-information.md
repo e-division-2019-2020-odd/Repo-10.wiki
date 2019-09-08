@@ -38,6 +38,7 @@ A conveyor system is a common piece of mechanical handling equipment that moves 
 ![conveyor belt](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(6).png?raw=true)
 ### 2.ELECTROMAGNETIC LIFTS
 Huge, strong electromagnets are employed in heavy industrial cranes, such as those in salvage yards, to lift, move and drop heavy iron or steel objects. These electromagnets are typically contained in a heavy cage or machined steel casing, insulated from the copper or aluminum winding inside.
+![electromagnetic lifts](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(14).png?raw=true)
 ### 3.ROBOTIC ARMS
 An industrial robot is a robot system used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axis.[1]
 Typical applications of robots include welding, painting, assembly, pick and place for printed circuit boards, packaging and labeling, palletizing, product inspection, and testing; all accomplished with high endurance, speed, and precision. They can assist in material handling.
