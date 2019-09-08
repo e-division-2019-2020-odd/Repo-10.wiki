@@ -1,4 +1,4 @@
-# PROBLEM DEFINITION
+# PROBLEM DEFINITION.
 
 ### ENGINEERS: _SHREYA KULKARNI, VISHAL RAGI, RITISH MIRJE, GAUTAM KONGI_
 ### USER: _FACTORIES AND INDUSTRIES_
@@ -19,15 +19,15 @@
 |12.|As you want it to be of the best quality i hope you are not worried about the cost! |of course not. How much would be the cost of the machine with all the above listed features?  |Constraint. |
 |13.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |- |
 |14.|When do u want the machine to be delivered? |I want it to be done as early as possible. |Constraint. |
-|15.|OK sir, We'll make sure that the machine will be flawless.|Thank you|- |
-## FRAMING OBJECTIVES
+|15.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|- |
+## FRAMING OBJECTIVES.
 * Designing a  machine that will load and unload the required materials/goods.
 * The machine should be sturdy and strong.
 * It should be quick enough(take around 2 mins)in loading and unloading the goods at once.
 * It should be power efficient.
 * The machine should be mobile.
 
-## PRIORITY TABLE
+## PRIORITY TABLE.
 |Objectives|Sturdy and strong|Fast working|Power efficient|Motile|Score|
 |---|---|---|---|---|---|
 |Sturdy and strong|***|1|0|1|2|
@@ -38,7 +38,7 @@
 ## VERSION 1.1
 Design a loading and unloading machine that will load and unload the required goods. The machine should be sturdy and strong. It should be quick enough in loading and unloading. The machine should be power efficient. It should be transportable.
 
-## IDENTIFYING CONSTRAINTS
+## IDENTIFYING CONSTRAINTS.
 * The machine should have dimensions of 1 ft length, 20 cm width, and 20 cm height.
 * The machine should be capable of carrying goods easily .
 * The machine should consist of top notch materials.
@@ -47,7 +47,7 @@ Design a loading and unloading machine that will load and unload the required go
 ## VERSION 1.2
 Design a loading and unloading machine that will load and unload the required goods in quick time. It should be strong and sturdy. It should be power efficient and transportable. The machine should be 1 ft in length, 20 cm in in width, and 20 cm in height. The machine should be capable of carrying goods easily. It should be manufactured using top notch components and should be delivered as early as possible.
 
-## FUNCTIONS
+## FUNCTIONS.
 * The machine should have good backup capacity.
 * The machine should be completely automatic.
 * It should safely carry the bags and bricks while loading.
