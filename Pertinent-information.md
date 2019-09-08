@@ -35,6 +35,7 @@ an intermittent-operation or continuous-operation hoisting and conveying machine
 
 ### 1.CONVEYOR BELTS
 A conveyor system is a common piece of mechanical handling equipment that moves materials from one location to another. Conveyors are especially useful in applications involving the transportation of heavy or bulky materials. Conveyor systems allow quick and efficient transportation for a wide variety of materials, which make them very popular in the material handling and packaging industries. They also have popular consumer applications, as they are often found in supermarkets and airports, constituting the final leg of item/ bag delivery to customers. Many kinds of conveying systems are available and are used according to the various needs of different industries. There are chain conveyors (floor and overhead) as well. Chain conveyors consist of enclosed tracks, I-Beam, towline, power & free, and hand pushed trolleys.
+![conveyor belt](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(6).png?raw=true)
 ### 2.ELECTROMAGNETIC LIFTS
 Huge, strong electromagnets are employed in heavy industrial cranes, such as those in salvage yards, to lift, move and drop heavy iron or steel objects. These electromagnets are typically contained in a heavy cage or machined steel casing, insulated from the copper or aluminum winding inside.
 ### 3.ROBOTIC ARMS
