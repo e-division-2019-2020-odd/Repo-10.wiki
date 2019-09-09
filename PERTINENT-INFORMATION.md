@@ -1,11 +1,11 @@
 # LOADING UNLOADING MACHINE
 ## NEED STATEMENT:
 ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICLES PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
-## ACTUAL PROBLEM :
-ONE OF THE WAREHOUSES IN YOUR TOWN LIKES TO GO FOR AUTOMATION OF LOADING UNLOADING OF GOODS. YOU HAVE TO DESIGN A MACHINE THAT DETECTS WHEN A GOODS VEHICLES PARKED AND THEN LOADS AS PER THE REQUIREMENTS.
+## ACTUAL PROBLEM 
+WE NEED TO BUILD AN AUTOMATED MACHINE FOR LOADING AND UNLOADING OF GOODS.THE MACHINE NEEDS TO BE STRONG ENOUGH TO SUSTAIN THE WEIGHT OF THE SACKS AND ALSO WORK IN A VERY EFFECTIVE WAY.THIS MACHINE HAS TO BE ECONOMICAL AT THE SAME TIME VERY PRODUCTIVE AND ALSO COMPACT.
 ## ABOUT LOADING UNLOADING MACHINE:
 an intermittent-operation or continuous-operation hoisting and conveying machine used to perform loading-unloading, conveying, and stacking operations with bulk and unit (piece) goods. The machines frequently include independent hoists or conveying machines or units.Loading-unloading machines may be stationary, mobile, or self-propelled (with wheels or crawlers), depending on the operations performed. They may be driven by-internal-combustion engines or electric motors; whose power is transmitted to the working and drive elements through mechanical or hydraulic transmissions. Loading-unloading machines are divided into two basic groups: loaders, which primarily perform loading operations but are often also used for conveying goods, understand, which are generally used only for unloading bulk goods. The term “loading unloading machine” is also used in a broader sense to apply to all machines that can be used in loading-unloading work, such as cranes, portable and mobile conveyors, power shovels, and scrapers.
-![roller conveyor belt](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(8).png?raw=true)
+![sucktion loading unloading](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(16).png?raw=true)
 
 ## THE EXISTING SOLUTIONS FOR LOADING UNLOADING 
 * Robotic arms
