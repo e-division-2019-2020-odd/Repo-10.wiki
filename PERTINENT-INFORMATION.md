@@ -48,6 +48,6 @@ In the year 2015, an estimated 1.64 million industrial robots were in operation 
 ***
 
 ### REFERENCES 
-CONVEYOR BELTS---https://en.wikipedia.org/wiki/Conveyor_system
-ELECTROMAGNETIC LIFTS---https://en.wikipedia.org/wiki/Magnetic_levitation
-ROBOTIC ARMS--- https://en.wikipedia.org/wiki/Industrial_robot
+* CONVEYOR BELTS---https://en.wikipedia.org/wiki/Conveyor_system
+* ELECTROMAGNETIC LIFTS---https://en.wikipedia.org/wiki/Magnetic_levitation
+* ROBOTIC ARMS--- https://en.wikipedia.org/wiki/Industrial_robot
