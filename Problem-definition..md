@@ -17,9 +17,9 @@
 |10.|Do you want any extra features in the system? |While loading the machine should be able to weigh the bags and bricks. |Function. |
 |11.|Should the machine be built using the top notch components? |Yes, As I am planning to use it for a longer period of time. |Constraint. |
 |12.|As you want it to be of the best quality i hope you are not worried about the cost! |of course not. How much would be the cost of the machine with all the above listed features?  |Constraint. |
-|13.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |- |
+|13.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |-- |
 |14.|When do u want the machine to be delivered? |I want it to be done as early as possible. |Constraint. |
-|15.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|- |
+|15.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|-- |
 ## FRAMING OBJECTIVES.
 * Designing a  machine that will load and unload the required materials/goods.
 * The machine should be sturdy and strong.
