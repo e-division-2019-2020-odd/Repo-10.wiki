@@ -5,21 +5,21 @@
 
 |S.L.No.|Questions|Answers|Objectives/Constraints/Functions|
 |---|---|---|---|
-|1.|What are the problems faced by you and how can i help you? |I am facing the problem as less number of workers are available. So I need a machine which could help me. |Objective. |
-|2.|What type of machine you want me to design? |A machine which can load and unload the goods on its own. |Objective. |
-|3.|what kind of goods do you want to load and unload using the machine? |Sacks/bags of cement and bricks. |Objective. |
-|4.|What should be the size of the machine?  |1 ft in length, 20 cm in width and 20 cm in height. |Constraint. |
-|5.|Of what capacity do you want the machine to be? |I want the machine to carry at least 2 bags at a time. |Constraint. |
-|6.|Should the machine be capcitised with backup power system?| Yes,it would be better if u do so|Function |
-|7.|Do you want the machine to be fully automatic or semi automatic? |It should be fully automatic. |Function. |
-|8.|How should the machine load the bags? |The bags should be kept automatically on the conveyor belt with a robotic arm. |Objective. |
-|9. |Should unloading also be done automatically? |Yes, It would help a lot. |Function.|
-|10.|Do you want any extra features in the system? |While loading the machine should be able to weigh the bags and bricks. |Function. |
-|11.|Should the machine be built using the top notch components? |Yes, As I am planning to use it for a longer period of time. |Constraint. |
-|12.|As you want it to be of the best quality i hope you are not worried about the cost! |of course not. How much would be the cost of the machine with all the above listed features?  |Constraint. |
-|13.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |-- |
-|14.|When do u want the machine to be delivered? |I want it to be done as early as possible. |Constraint. |
-|15.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|-- |
+|1.|What are the problems faced by you and how can i help you? |I am facing the problem as less number of workers are available. So I need a machine which could load and unload the bags. |Objective. |
+
+|2.|what kind of goods do you want to load and unload using the machine? |Sacks/bags of cement. |Objective. |
+|3.|What should be the size of the machine?  |1 ft in length, 20 cm in width and 20 cm in height. |Constraint. |
+|4.|What should be the capacity of the machine ? |The machine should carry at least 2 bags at a time. |Constraint. |
+
+|5.|Do you want the machine to be completely automatic or semi automatic? |It should be completely automatic. |Function. |
+|6.|How should the machine load the bags? |The bags should be kept automatically on the conveyor belt with a robotic arm. |Objective. |
+|7. |Should unloading also be done automatically? |Yes, It would help a lot. |Function.|
+
+|8.|Should the machine be built using the top notch components? |Yes, As I am planning to use it for a longer period of time. |Constraint. |
+|9.|As you want it to be of the best quality i hope you are not worried about the cost! |of course not. How much would be the cost of the machine with all the above listed features?  |Constraint. |
+|10.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |-- |
+|11.|When do u want the machine to be delivered? |I want it to be done as early as possible. |Constraint. |
+|12.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|-- |
 ## FRAMING OBJECTIVES.
 * Designing a  machine that will load and unload the required materials/goods.
 * The machine should be sturdy and strong.
