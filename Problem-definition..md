@@ -15,7 +15,7 @@
 |8.|Should the machine be built using the top notch components? |Yes, As I am planning to use it for a longer period of time. |Constraint. |
 |9.|Should the machine sense the type of the things before loading? |That would really be an advantage for us.|Function.|
 |10.|As you want it to be of the best quality i hope you are not worried about the cost! |of course not. How much would be the cost of the machine with all the above listed features?  |Constraint. |
-|11.|Sir, It would cost you around Rs/-4,000-5,000. |I am fine with price. |-- |
+|11.|Sir, It would cost you around Rs 5,000/- |I am fine with price. |-- |
 |12.|OK sir, We'll make sure that the machine will be flawless.|Thank you.|-- |
 ## FRAMING OBJECTIVES.
 * Designing a  machine that will load and unload the required materials/goods safely.
