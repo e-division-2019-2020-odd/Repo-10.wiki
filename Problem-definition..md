@@ -23,10 +23,11 @@
 * The machine should be mobile.
 
 ## PRIORITY TABLE.
-|Objectives|Sturdy and strong|Motile|Score|
-|---|---|---|---|
+|Objectives|Sturdy and strong|Motile|Safety in the area|Score|
+|---|---|---|---|---|
 |Sturdy and strong|***|1|1|
 |Motile|0|***|0|
+|Safety in the area|0|1|***|
 
 ## VERSION 1.1
 Design a loading and unloading machine that will load and unload the required goods. The machine should be sturdy and strong. It should be quick enough in loading and unloading. The machine should be power efficient. It should be transportable.
