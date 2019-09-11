@@ -41,9 +41,8 @@ Design a loading and unloading machine that will load and unload the required go
 
 ## FUNCTIONS.
 * The machine should sense the goods before lifting.
-* The machine should lift the goods.
 * It should transport goods from one end to other end.
 * It should safely unload the goods after transporting.
 ## VERSION 1.3
- Design a loading and unloading machine that will load and unload the required goods in quick time. It should be strong and sturdy. It should be transportable. The machine should be 30 cm in length, 20 cm in width, and 20 cm in height. The machine should be capable of carrying goods easily. It should be manufactured using top notch components. The machine will be powered with high backup capacity. It should be a fully automatic and should carry the bags and bricks safely.
+ Design a loading and unloading machine that will load and unload the required goods in quick time. It should be strong and sturdy. It should be transportable. The machine should be 30 cm in length, 20 cm in width, and 20 cm in height. The machine should be capable of carrying goods easily. It should be manufactured using top notch components. The machine should sense the goods before lifting. It should transport the goods from one end to other end. It should safely unload the goods after transporting.
 
