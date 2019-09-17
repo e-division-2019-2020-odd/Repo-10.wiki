@@ -10,7 +10,7 @@ Design a loading and unloading machine that will load and unload the required go
 |DATA|
 ### BLACK BOX MODEL
 
-
+![black box](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Untitled.jpg)
 
 
 ## FUNCTIONS OF THE SYSTEM 
