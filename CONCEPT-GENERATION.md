@@ -3,23 +3,26 @@
 Design a loading and unloading machine that will load and unload the required goods in quick time. It should be strong and sturdy. It should be transportable. The machine should be 30 cm in length, 20 cm in width, and 20 cm in height. The machine should be capable of carrying goods easily. It should be manufactured using top notch components. The machine should sense the goods before lifting. It should transport the goods from one end to other end. It should safely unload the goods after transporting.
 
 ## INPUTS AND OUTPUTS
-|--|INPUTS|OUTPUTS|
+|INPUTS|OUTPUTS|
 |--|--|--|
 |ENERGY|Electrical energy|Mechanical energy,sound energy|
 |MATERIAL|loading the goods|unloading the goods|
 |DATA|
 ### BLACK BOX MODEL
+
+
+
+
 ## FUNCTIONS OF THE SYSTEM 
-|FUNCTIONS|
-|--|
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
-|6.|
-|7.|
-|8.|
+1. Sensing the goods
+1. lifting the goods
+1. movement of the arm
+1. unloading of the goods
+
+
+
+
+
 
 ## FUNCTION TREE
 
