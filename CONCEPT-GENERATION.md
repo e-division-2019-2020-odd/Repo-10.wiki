@@ -4,10 +4,10 @@ Design a loading and unloading machine that will load and unload the required go
 
 ## INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
-|--|--|--|
-|ENERGY|Electrical energy|Mechanical energy,sound energy|
-|MATERIAL|loading the goods|unloading the goods|
-|DATA|
+|--|--|
+|ENERGY (Electrical energy)|energy(Mechanical energy,sound energy)|
+|MATERIAL(loading the goods)|MATERIAL(unloading the goods)|
+|DATA|-|
 ### BLACK BOX MODEL
 
 ![black box](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Untitled.jpg)
