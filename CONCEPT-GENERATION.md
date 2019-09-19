@@ -14,25 +14,42 @@ Design a loading and unloading machine that will load and unload the required go
 
 
 ## FUNCTIONS OF THE SYSTEM 
-1. Sensing the goods
-1. lifting the goods
-1. movement of the arm
-1. unloading of the goods
+1. Receiving the information
+2. Reading the data 
+3. Sensing the goods
+4. lifting the goods
+5. unloading of the goods
 
 
+## FUNCTION TREE 
+1. Receiving the information            
+            !                                  
+receive the task to be done            
+2. Reading the data
+          !                                     
+ identify the given data
+3. Sensing the goods                    
+           !                                      
+  identify the provided                    
+       goods                             
+4. Lifting the goods
+          !                                       
+   lift and move it in 
+ all possible directions  
+5. Unloading of goods
+          !
+  should display number
+     of bags unloaded
 
 
-
-
-## FUNCTION TREE
 
 ## GLASS BOX REPRESENTATION
 
 ## MORPHOLOGICAL CHART
 
-|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|--|--|--|--|--|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
+|SL.No|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|--|--|--|--|--|--|
+|1.|Lifting load|Robotic arm|Fork lift|Hydraulic lift|Robotic arm|
+|2.|Sensor|LDR Sensor|contact micro switches|IR sensor|Ultrasonic range sensor|
+|3.|Picking|Gear mechanism|Crank rocker mechanism|Worm and spur mechanism|Rack and pinion|
+|4.|Positioning|Rack and pinion|Gear mechanism|Rack and pinion|Gear mechanism|
