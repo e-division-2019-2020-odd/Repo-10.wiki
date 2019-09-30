@@ -4,7 +4,10 @@
 2. Ease of use
 3. Portability
 4. Use of standard parts
-5. 
+5. Cost
+
+**ASSIGNING WEIGHTS FOR THE STATED OBJECTIVES**
+
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
 | Safety |   |   |   |   |
