@@ -33,19 +33,19 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 2 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety |  datum |   |
+| 2 | Ease of Use |datum   |   |
+|   | Portability |   datum|   |
+|   | Use of Standard Parts |datum   |   |
+|   | Cost |  datum |   |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 3 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
-|   | Cost |   |   |
+|   | Safety | +  |   |
+| 3 | Ease of Use | ++  |   |
+|   | Portability |  - |   |
+|   | Use of Standard Parts | +  |   |
+|   | Cost | +  |   |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
