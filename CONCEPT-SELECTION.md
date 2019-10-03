@@ -1,32 +1,34 @@
 ## IDENTIFIED AND PRIORITISED OBJECTIVES
+|sl no.|objectives|weightage|
 
-1. Safety
-2. Ease of use
-3. Portability
-4. Use of standard parts
-5. Cost
+|1.| Safety|8|
+|---|---|---|
+|2. |Ease of use|7|
+|3.| Portability|5|
+|4.| Use of standard parts|8|
+|5.|Cost|9|
 
 **ASSIGNING WEIGHTS FOR THE STATED OBJECTIVES**
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
-| Safety |   |   |   |   |
-| Ease of Use |   |   |   |   |
-| Portability |   |   |   |   |
-| Use of Standard Parts |   |   |   |   |
-| Cost |   |   |   |   |
-| + Score |   |   |   |   |
-| -Score |   |   |   |   |
-| Total |   |   |   |   |
+| Safety |-   |  datum | + |   |
+| Ease of Use |+ |datum | ++  |   |
+| Portability | ++  |datum| -  |   |
+| Use of Standard Parts |+   |datum|+   |   |
+| Cost | +  |  datum | +  |   |
+| + Score | 34  |  0 | 39  |   |
+| -Score | -8  |  0 | -5  |   |
+| Total |26   |  0 |34   |   |
 
 The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety |   |   |
-| 1 | Ease of Use |   |   |
-|   | Portability |   |   |
-|   | Use of Standard Parts |   |   |
+|   | Safety | -  |   |
+| 1 | Ease of Use |+   |   |
+|   | Portability | ++  |   |
+|   | Use of Standard Parts |+   |   |
 |   | Cost |   |   |
 
 | Design Idea No. | Objective | Score Given | Justification |
