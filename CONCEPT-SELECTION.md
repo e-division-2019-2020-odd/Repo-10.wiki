@@ -15,6 +15,42 @@
 | Safety |-   |  datum | + |   |
 | Ease of Use |+ |datum | ++  |   |
 | Portability | ++  |datum| -  |   |
+CONTROL UNIT :
+Control unit	Input	Locomotive unit	Moving unit
+Material	no	no
+Data	yes	no
+Energy	no	no
+Spatial arrangement	no	no
+JUSTIFICATION:-
+
+Control unit sends input data in the form of Bluetooth signal for actuation in response with locomotory unit.(DATA)
+Display unit displays the total count of boxes in response to control unit.(DATA)
+LOCOMOTIVE UNIT :
+Locomotive unit	Input	Control unit	Moving unit
+Material	no	no
+Data	yes	yes
+Energy	no	yes
+Spatial arrangement	no	yes
+JUSTIFICATION:-
+
+Locomotory unit responses the input data provided by control unit for actuation.(DATA)
+Locomotory unit sends data in response to load and unload the object.(DATA)
+Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
+Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+MOVING UNIT :
+Moving unit	Input	Control unit	Locomotive unit
+Material	no	no
+Data	no	yes
+Energy	no	yes
+Spatial arrangement	no	yes
+JUSTIFICATION:-
+
+Moving unit receives data to load and unload the boxes in response to locomotory unit.(DATA)
+Energy is transferred from locomotive to load and unload unit in order to achieve arm movement.(ENERGY)
+Robotic Arm is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+
+
+
 | Use of Standard Parts |+   |datum|+   |   |
 | Cost | +  |  datum | +  |   |
 | + Score | 34  |  0 | 39  |   |
