@@ -52,6 +52,7 @@ Robotic Arm is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
 
 
 | Use of Standard Parts |+   |datum|+   |   |
+|--|--|--|--|--|
 | Cost | +  |  datum | +  |   |
 | + Score | 34  |  0 | 39  |   |
 | -Score | -8  |  0 | -5  |   |
