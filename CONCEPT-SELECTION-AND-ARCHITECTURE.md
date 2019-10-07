@@ -1,8 +1,8 @@
-## IDENTIFIED AND PRIORITISED OBJECTIVES
-|sl no.|objectives|weightage|
+**IDENTIFIED AND PRIORITISED OBJECTIVES**
 
-|1.| Safety|8|
+|sl no.|objectives|weightage|
 |---|---|---|
+|1.| Safety|8|
 |2. |Ease of use|7|
 |3.| Portability|5|
 |4.| Use of standard parts|8|
