@@ -1,4 +1,4 @@
-**IDENTIFIED AND PRIORITISED OBJECTIVES**
+### IDENTIFIED AND PRIORITISED OBJECTIVES
 
 |sl no.|objectives|weightage|
 |---|---|---|
@@ -8,7 +8,8 @@
 |4.| Use of standard parts|8|
 |5.|Cost|9|
 
-**ASSIGNING WEIGHTS FOR THE STATED OBJECTIVES**
+### ASSIGNING WEIGHTS FOR THE STATED OBJECTIVES
+**PUGH CHART**
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
