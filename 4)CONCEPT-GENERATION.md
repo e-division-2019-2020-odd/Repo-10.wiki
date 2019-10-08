@@ -37,3 +37,16 @@ https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/function%20tree.
 |2.|Sensor|LDR Sensor|contact micro switches|IR sensor|Ultrasonic range sensor|
 |3.|Picking|Gear mechanism|Crank rocker mechanism|Worm and spur mechanism|Rack and pinion|
 |4.|Positioning|Rack and pinion|Gear mechanism|Rack and pinion|Gear mechanism|
+
+### DESIGN 1
+![RAGI](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github3.jpg?raw=true)
+
+### DESIGN 2
+![SHREYA](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github2.jpg?raw=true)
+
+### DESIGN 3
+![KONGI](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github1.jpg?raw=true)
+
+### DESIGN 4
+
+
