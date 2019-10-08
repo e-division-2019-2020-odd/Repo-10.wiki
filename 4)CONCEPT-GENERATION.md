@@ -22,18 +22,8 @@ Design a loading and unloading machine that will load and unload the required go
 
 
 ## FUNCTION TREE 
-1. Receiving the information  ->                         
-receive the task to be done   ->         
-2. Reading the data->                
- identify the given data  ->
-3. Sensing the goods  ->                             
-  identify the provided goods ->             
-4. Lifting the goods ->                  
-   lift and move it in ->
- all possible directions -> 
-5. Unloading of goods ->
-  should display number ->
-     of bags unloaded
+
+https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/function%20tree.jpg?raw=true
 
 ## GLASS BOX REPRESENTATION
 ![glass box(temp)](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/exploration%20shit.jpg?raw=true)
