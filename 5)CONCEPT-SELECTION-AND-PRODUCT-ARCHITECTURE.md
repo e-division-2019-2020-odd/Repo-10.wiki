@@ -53,7 +53,7 @@ The Best Concept Design is Design
 |   | Use of Standard Parts | +  | it includes all specialized,good quality parts. |
 |   | Cost | +  |The cost is fair enough for the project.   |
 
-               The design is completely safe as it doesn't include any sharp corners and is insulated. Each part in the machine is highly mobile with very basic type of sub-systems. It is designed with proper idea using good quality parts. Though it is motile, consumption of more space is a drawback. It is cost-effective and better design .
+              ##  The design is completely safe as it doesn't include any sharp corners and is insulated. Each part in the machine is highly mobile with very basic type of sub-systems. It is designed with proper idea using good quality parts. Though it is motile, consumption of more space is a drawback. It is cost-effective and better design .
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
