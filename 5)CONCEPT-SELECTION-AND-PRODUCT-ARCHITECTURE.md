@@ -13,14 +13,14 @@
 
 | Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
 | --- | --- | --- | --- | --- |
-| Safety |+  |  datum | + |  - |
-| Ease of Use |++ |datum | ++  | + |
-| Portability | - |datum| -  |  ++ |
-| Use of Standard Parts |+   |datum|+ |+   |
-| Cost | - |  datum | +  |  + |
-| + Score | 28  |  0 | 37  | 34 |
-| -Score | -14|  0 | -5  |  -6 |
-| Total |14   |  0 |32  | 28 |
+| Safety |+  |  datum | + | +  |
+| Ease of Use |+ |datum | ++  | - |
+| Portability | + |datum| - |  + |
+| Use of Standard Parts |-  |datum|+ |+   |
+| Cost | + |  datum | +  |  + |
+| + Score | 27  |  0 | 37  | 28 |
+| -Score | -8|  0 | -5 |  -7 |
+| Total |19  |  0 |32  | 21 |
 
 
 
