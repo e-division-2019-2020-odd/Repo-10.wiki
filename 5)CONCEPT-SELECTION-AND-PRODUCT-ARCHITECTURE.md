@@ -16,6 +16,12 @@
 | Safety |-   |  datum | + |   |
 | Ease of Use |+ |datum | ++  |   |
 | Portability | ++  |datum| -  |   |
+| Use of Standard Parts |+   |datum|+   |   |
+| Cost | +  |  datum | +  |   |
+| + Score | 34  |  0 | 39  |   |
+| -Score | -8  |  0 | -5  |   |
+| Total |26   |  0 |34   |   |
+
 CONTROL UNIT :
 Control unit	Input	Locomotive unit	Moving unit
 Material	no	no
@@ -52,12 +58,7 @@ Robotic Arm is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
 
 
 
-| Use of Standard Parts |+   |datum|+   |   |
-|--|--|--|--|--|
-| Cost | +  |  datum | +  |   |
-| + Score | 34  |  0 | 39  |   |
-| -Score | -8  |  0 | -5  |   |
-| Total |26   |  0 |34   |   |
+
 
 The Best Concept Design is Design
 
