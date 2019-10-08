@@ -34,7 +34,7 @@ The Best Concept Design is Design
 |   | Safety |+|as no sharp edges the bags are protected and also humans around as the parts are properly housed|
 | 1 | Ease of Use |+|due to the mobility eater and the functions being controlled by the remote its easier to use|
 |   | Portability |+|the portability  is considerably better than the datum |
-|   | Use of Standard Parts |-|although he use of standard parts is being made not all parts are genuine|
+|   | Use of Standard Parts |-|although  the use of standard parts is being made not all parts are genuine|
 |   | Cost |+|this design is cost efficient |
 
 | Design Idea No. | Objective | Score Given | Justification |
@@ -53,7 +53,7 @@ The Best Concept Design is Design
 |   | Use of Standard Parts | +  | it includes all specialized,good quality parts. |
 |   | Cost | +  |The cost is fair enough for the project.   |
 
-               the design is completely safe as it doesn't include any sharp corners and is insulated.
+               The design is completely safe as it doesn't include any sharp corners and is insulated. Each part in the machine is highly mobile with very basic type of sub-systems. It is designed with proper idea using good quality parts. Though it is motile, consumption of more space is a drawback. It is cost-effective and better design .
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
