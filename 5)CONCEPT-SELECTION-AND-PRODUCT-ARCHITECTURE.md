@@ -31,11 +31,11 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety | -  |   |
+|   | Safety | +  |   |
 | 1 | Ease of Use |+   |   |
-|   | Portability | ++  |   |
-|   | Use of Standard Parts |+   |   |
-|   | Cost |   |   |
+|   | Portability | +  |   |
+|   | Use of Standard Parts |-   |   |
+|   | Cost |  + |   |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
@@ -47,11 +47,11 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety | +  |   |
-| 3 | Ease of Use | ++  |   |
-|   | Portability |  - |   |
-|   | Use of Standard Parts | +  |   |
-|   | Cost | +  |   |
+| 3  | Safety | +  | it doesn't include any sharp corners and is completely insulated . |
+|  | Ease of Use | ++  | each part of every machine is completely mobile and include very basic type of sub-systems in it.   |
+|   | Portability |  - |it includes wheels but even-though motility of is not so easy as it consumes more space. |
+|   | Use of Standard Parts | +  | it includes all specialized,good quality parts. |
+|   | Cost | +  |The cost is fair enough for the project.   |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
