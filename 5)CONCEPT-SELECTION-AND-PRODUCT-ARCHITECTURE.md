@@ -31,11 +31,11 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-|   | Safety | +  |   |
-| 1 | Ease of Use |+   |   |
-|   | Portability | +  |   |
-|   | Use of Standard Parts |-   |   |
-|   | Cost |  + |   |
+|   | Safety |+|as no sharp edges the bags are protected and also humans around as the parts are properly housed|
+| 1 | Ease of Use |+|due to the mobility eater and the functions being controlled by the remote its easier to use|
+|   | Portability |+|the portability  is considerably better than the datum |
+|   | Use of Standard Parts |-|although he use of standard parts is being made not all parts are genuine|
+|   | Cost |+|this design is cost efficient |
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
