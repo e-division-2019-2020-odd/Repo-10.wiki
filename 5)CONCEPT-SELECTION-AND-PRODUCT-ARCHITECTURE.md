@@ -47,11 +47,13 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-| 3  | Safety | +  | it doesn't include any sharp corners and is completely insulated . |
+| 3  | Safety | +  | it includes blunt corners and is completely insulated . |
 |  | Ease of Use | ++  | each part of every machine is completely mobile and include very basic type of sub-systems in it.   |
 |   | Portability |  - |it includes wheels but even-though motility of is not so easy as it consumes more space. |
 |   | Use of Standard Parts | +  | it includes all specialized,good quality parts. |
 |   | Cost | +  |The cost is fair enough for the project.   |
+
+               the design is completely safe as it doesn't include any sharp corners and is insulated.
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
