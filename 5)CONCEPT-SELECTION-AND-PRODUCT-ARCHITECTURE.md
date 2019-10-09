@@ -36,7 +36,8 @@ The Best Concept Design is Design
 |   | Portability |+|the portability  is considerably better than the datum |
 |   | Use of Standard Parts |-|although  the use of standard parts is being made not all parts are genuine|
 |   | Cost |+|this design is cost efficient |
- The design is completely safe as it doesn't have sharp edges and bags are  protected and humans are properly housed.Easy mobility and remote control system makes it more attractive.   
+
+ ### The design is completely safe as it doesn't have sharp edges and bags are  protected and humans are properly housed.Easy mobility and remote control system makes it more attractive.   
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
