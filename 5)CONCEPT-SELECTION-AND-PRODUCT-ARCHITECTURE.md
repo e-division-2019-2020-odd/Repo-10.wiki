@@ -67,3 +67,17 @@ The Best Concept Design is Design
 |   | Portability |   |   |
 |   | Use of Standard Parts |   |   |
 |   | Cost |   |   |
+
+## CLUSTERING OF SUB-SYSTEMS 
+
+![](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/chart.png?raw=true)
+
+** IDENTIFIED LIST OF SUB-SYSTEMS**
+
+1. Control unit.
+
+2. Locomotive unit
+
+3. Moving unit.
+
+4. Dispensing unit.
