@@ -72,7 +72,7 @@ The Best Concept Design is Design
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/chart.png?raw=true)
 
-** IDENTIFIED LIST OF SUB-SYSTEMS**
+## IDENTIFIED LIST OF SUB-SYSTEMS
 
 1. Control unit.
 
@@ -81,3 +81,7 @@ The Best Concept Design is Design
 3. Moving unit.
 
 4. Dispensing unit.
+
+## FUNCTION TREE V/S COMPONENT HIERARCHY CHART
+
+![](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Untitled.png?raw=true)
