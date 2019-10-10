@@ -11,7 +11,7 @@
 ### ASSIGNING WEIGHTS FOR THE STATED OBJECTIVES
 **PUGH CHART**
 
-| Objectives | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
+| Objectives | Design Idea 1 | Design Idea 2 | Design Idea 4 | Design Idea 3 |
 | --- | --- | --- | --- | --- |
 | Safety |+  |  datum | + | +  |
 | Ease of Use |+ |datum | ++  | - |
@@ -49,8 +49,8 @@ The Best Concept Design is Design
 
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
-| 3  | Safety | +  | it includes blunt corners and is completely insulated . |
-|  | Ease of Use | ++  | each part of every machine is completely mobile and include very basic type of sub-systems in it.   |
+| 4 | Safety | +  | it includes blunt corners and is completely insulated . |
+|   | Ease of Use | ++  | each part of every machine is completely mobile and include very basic type of sub-systems in it.   |
 |   | Portability |  - |it includes wheels but even-though motility of is not so easy as it consumes more space. |
 |   | Use of Standard Parts | +  | it includes all specialized,good quality parts. |
 |   | Cost | +  |The cost is fair enough for the project.   |
@@ -63,10 +63,13 @@ The Best Concept Design is Design
 | Design Idea No. | Objective | Score Given | Justification |
 | --- | --- | --- | --- |
 |   | Safety |   |   |
-| 4 | Ease of Use |   |   |
+| 3 | Ease of Use |   |   |
 |   | Portability |   |   |
 |   | Use of Standard Parts |   |   |
 |   | Cost |   |   |
+
+## FINALIZED MODEL
+![FINALIZED](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github5.jpeg?raw=true) 
 
 ## CLUSTERING OF SUB-SYSTEMS 
 
