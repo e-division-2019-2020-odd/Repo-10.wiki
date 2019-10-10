@@ -47,4 +47,4 @@ Design a loading and unloading machine that will load and unload the required go
 
 
 ### DESIGN 4
-![RITISH](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github4.jpg?raw=true)
+![RITISH](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/github5.jpeg?raw=true)
