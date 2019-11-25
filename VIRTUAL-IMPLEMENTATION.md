@@ -2,7 +2,7 @@
 ## BASE
 ![BASE](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(31).png?raw=true)
 ## BODY
-
+![BODY](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(32).png?raw=true)
 ## ARM
 ![ARM](https://github.com/e-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(29).png?raw=true)
 ## FINAL PROTOTYPE
