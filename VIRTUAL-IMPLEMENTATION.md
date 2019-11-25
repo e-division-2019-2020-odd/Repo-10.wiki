@@ -1,1 +1,6 @@
-.
+# 3D MODEL OF SUB SYSTEMS
+## BASE
+
+## BODY
+
+## ARM
