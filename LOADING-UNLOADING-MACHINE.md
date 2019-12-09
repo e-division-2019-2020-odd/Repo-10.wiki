@@ -1,0 +1,2 @@
+### loading and unloading bot
+This bot consists of a three wheeled lifting machine.The lifting machine is made up of three wheels (2 dc motors of 30rpm) and a free wheel , base and shoulder arm is contolled by the servo motor (MG996) which can lift up to 2kgs, elbow arm is controlled by 1 servo motor (sg90) which can lift up to 1kg. It is further connected by aurdino mega 2560 and 2 channel relay. The bot moves to the inital position and lifts the object by the help of gripper and moves towards the conveyor system and drops the object.
